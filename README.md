@@ -27,6 +27,7 @@ Przy pierwszym uruchomieniu Better Spoti automatycznie podłączy się do Twojeg
 ## Co potrafi
 
 - **Edytor wizualny z podglądem na żywo** — kolory, zaokrąglenia, szkło, czcionki, poświata, ukrywanie paneli i własny CSS.
+- **Strefa personalizacji całego Spotify** — osobne ustawienia dla panelu bocznego, górnego paska, głównego widoku, paska odtwarzania, okładek, przycisków i pasków przewijania (kolor, przezroczystość, szkło, promienie).
 - **8 gotowych motywów**: Midnight, AMOLED, Nord, Catppuccin Mocha, Sunset, Neon Glass, Lavender Haze, Retro 95.
 - **Zapis własnych motywów** i błyskawiczne przełączanie.
 - **13 wbudowanych wtyczek** (lista niżej) + kreator własnych wtyczek CSS/JS.

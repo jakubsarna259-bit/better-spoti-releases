@@ -31,6 +31,7 @@ Przy pierwszym uruchomieniu Better Spoti automatycznie podłączy się do Twojeg
 - **Zapis własnych motywów** i błyskawiczne przełączanie.
 - **13 wbudowanych wtyczek** (lista niżej) + kreator własnych wtyczek CSS/JS.
 - **Teledysk na całym tle** — jeśli utwór ma Canvas, leci jako tło aplikacji.
+- **Własne tło** — wklej link do teledysku z YouTube (albo GIF-a / obrazu / wideo) i ustaw go jako tło całego Spotify, z regulacją widoczności.
 - **Okno aplikacji** jak natywna appka (bez kart i paska adresu).
 - **Automatyczne aktualizacje** — po prostu uruchom ponownie aplikację.
 

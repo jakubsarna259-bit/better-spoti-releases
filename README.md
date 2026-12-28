@@ -52,6 +52,7 @@ Przy pierwszym uruchomieniu Better Spoti automatycznie podłączy się do Twojeg
 | **Ciepła noc** | Ciepła poświata zmniejszająca niebieskie światło wieczorem. |
 | **Ambient cover** | Rozmyta okładka utworu zabarwia tło aplikacji. |
 | **Teledysk na tle** | Teledysk (Canvas) bieżącego utworu jako pełne tło aplikacji. |
+| **Korektor dźwięku** | Pływający panel „EQ”: 6 pasm i presety (Bass Boost, Wokal, Rock, Electronic, Treble…) na wbudowanym korektorze Spotify. |
 
 Własną wtyczkę dodasz w zakładce **Wtyczki → Nowa wtyczka** — wystarczy CSS i/lub JavaScript (API: `bs.onCleanup`, `bs.interval`, `bs.on`, `bs.log`, `bs.query`, `bs.queryAll`).
 

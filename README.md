@@ -32,6 +32,7 @@ Przy pierwszym uruchomieniu Better Spoti automatycznie podłączy się do Twojeg
 - **13 wbudowanych wtyczek** (lista niżej) + kreator własnych wtyczek CSS/JS.
 - **Teledysk na całym tle** — jeśli utwór ma Canvas, leci jako tło aplikacji.
 - **Własne tło** — wklej link do teledysku z YouTube (albo GIF-a / obrazu / wideo) i ustaw go jako tło całego Spotify — interfejs staje się przezroczysty, a Ty regulujesz widoczność tła.
+- **Equalizer** — osobna zakładka w Better Spoti: wykres 6 pasm z przeciąganymi punktami, presety (Bass Boost, Wokal, Rock, Electronic…) i suwaki Bass / Głos / Tony wysokie.
 - **Okno aplikacji** jak natywna appka (bez kart i paska adresu).
 - **Automatyczne aktualizacje** — po prostu uruchom ponownie aplikację.
 
@@ -52,7 +53,6 @@ Przy pierwszym uruchomieniu Better Spoti automatycznie podłączy się do Twojeg
 | **Ciepła noc** | Ciepła poświata zmniejszająca niebieskie światło wieczorem. |
 | **Ambient cover** | Rozmyta okładka utworu zabarwia tło aplikacji. |
 | **Teledysk na tle** | Teledysk (Canvas) bieżącego utworu jako pełne tło aplikacji. |
-| **Korektor dźwięku** | Pełnoekranowa zakładka „EQUALIZER” z wykresem 6 pasm (przeciągane punkty), presetami (Bass Boost, Wokal, Rock…) i suwakami Bass/Głos/Tony wysokie. |
 
 Własną wtyczkę dodasz w zakładce **Wtyczki → Nowa wtyczka** — wystarczy CSS i/lub JavaScript (API: `bs.onCleanup`, `bs.interval`, `bs.on`, `bs.log`, `bs.query`, `bs.queryAll`).
 
